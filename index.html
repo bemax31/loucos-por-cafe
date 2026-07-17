@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Loucos por Café</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+
+        <h1>☕ Loucos por Café</h1>
+
+        <p>
+            Drinks exclusivos, bolos artesanais, cookies recheados
+            e tudo que um apaixonado por café merece.
+        </p>
+
+        <button id="btnSaibaMais">
+            Saiba Mais
+        </button>
+
+    </header>
+
+    <section class="sobre">
+
+        <h2>Quem Somos</h2>
+
+        <p>
+            A Loucos por Café nasceu para reinventar a experiência
+            de tomar café. Criamos bebidas exclusivas, sobremesas
+            artesanais e receitas que combinam perfeitamente com
+            cafés especiais.
+        </p>
+
+    </section>
+
+    <section class="produtos">
+
+        <h2>Nossos Produtos</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>☕ Drinks Especiais</h3>
+                <p>Café com Nutella, Caramelo, Pistache e muito mais.</p>
+            </div>
+
+            <div class="card">
+                <h3>🍰 Bolos</h3>
+                <p>Bolo de Cappuccino, Chocolate, Cenoura e Red Velvet.</p>
+            </div>
+
+            <div class="card">
+                <h3>🍪 Cookies</h3>
+                <p>Cookies recheados com café, chocolate e doce de leite.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="cep">
+
+        <h2>Verifique se entregamos na sua região</h2>
+
+        <input type="text" id="cep" placeholder="Digite seu CEP">
+
+        <button onclick="buscarCEP()">
+            Buscar CEP
+        </button>
+
+        <p><strong>Rua:</strong> <span id="rua"></span></p>
+
+        <p><strong>Bairro:</strong> <span id="bairro"></span></p>
+
+        <p><strong>Cidade:</strong> <span id="cidade"></span></p>
+
+    </section>
+
+    <section class="contato">
+
+        <h2>Contato</h2>
+
+        <form id="formContato">
+
+            <input
+                type="text"
+                placeholder="Nome"
+                required
+            >
+
+            <input
+                type="email"
+                placeholder="Email"
+                required
+            >
+
+            <textarea
+                placeholder="Mensagem"
+                required
+            ></textarea>
+
+            <button type="submit">
+                Enviar
+            </button>
+
+        </form>
+
+    </section>
+
+    <footer>
+
+        <p>© 2026 Loucos por Café</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
